@@ -1,0 +1,6 @@
+[deploy]
+# Copy the Medusa admin dashboard build artifacts from the build stage
+# to the runtime image. The `medusa build` command generates these files
+# in apps/backend/.medusa/server and they must be present at runtime for
+# the server to serve the admin dashboard.
+outputDirectories = ["apps/backend/.medusa/server"]
